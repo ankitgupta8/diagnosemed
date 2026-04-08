@@ -5,7 +5,7 @@ import { ALL_DIAGNOSES, GameCase, DifferentialCategory } from '@/types';
 
 // Initialize OpenAI client with Baseten inference endpoint
 const client = new OpenAI({
-  apiKey: 'g1SjmcWL.vaFVDRnYiiGpYsRyjxuapGEOa6S7Gl2N',
+  apiKey: '52hEVKKE.KgInA6B3FxUNeFrmikh1mfxiWbWshu8Z',
   baseURL: 'https://inference.baseten.co/v1',
 });
 
